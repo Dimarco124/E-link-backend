@@ -1,0 +1,52 @@
+/* Aggressive reset for all rounded corners to match strict rectangular E-Link style */
+.rounded,
+.rounded-sm,
+.rounded-md,
+.rounded-lg,
+.rounded-xl,
+.rounded-2xl,
+.rounded-3xl,
+[class*="rounded-"] {
+    border-radius: 0 !important;
+}
+
+/* Keep fully rounded exceptions for toggles/avatars where strict squares break functionality or logic */
+.rounded-full, 
+[class*="fi-avatar"] {
+    border-radius: 9999px !important;
+}
+
+.fi-ta-image img {
+    border-radius: 0 !important;
+}
+
+/* E-Link Premium Dark/Strict Theme Details */
+.fi-body {
+    background-color: #f8fafc !important; /* Extremely light grey/blue */
+}
+
+/* Make headers look sharp */
+.fi-header-heading {
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    color: #111827 !important;
+}
+
+/* Widget Customizations */
+.fi-wi-stats-overview-stat {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06) !important;
+    border: 1px solid #e5e7eb !important;
+    background-color: #ffffff !important;
+}
+
+/* Button & Active states */
+.fi-btn-primary {
+    border: 2px solid #f31505 !important;
+}
+
+/* Top bar customization */
+.fi-topbar {
+    border-bottom: 2px solid #f31505 !important;
+    box-shadow: none !important;
+}
